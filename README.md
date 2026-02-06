@@ -1,5 +1,8 @@
 # stylens - Chrome DevTools Protocol 样式提取 CLI
 
+> [!NOTE]
+> 该项目为 AI Coding 实现，暂未验证其可用性。谨慎用于生产用途。
+
 一个基于 Chrome DevTools Protocol (CDP) 的 Rust CLI 工具，用于获取网页元素的完整样式信息，包括层叠关系、计算样式和内联样式等所有 DevTools 数据。
 
 ## 功能特性
